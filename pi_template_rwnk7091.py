@@ -1,12 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Thu Nov 28 14:25:52 2019
-
-@author: amtrjs
-"""
-
-## Please don't change function names!
-
 import math
 from matplotlib import pyplot as plt
 import random
@@ -252,4 +243,5 @@ plt.show()
 # From this we can see that gauss legendre algorithm converges to pi in the fewest iterations.
 # when compared to the speed of the new_pi_approx algorithm it will be faster as well,
 # as with the new method we have to call the pochhammer function, resulting in more computation, rather than the singular 
+
 # for loop in the gauss-legendre, we essentially have 2 in the new approximation.
